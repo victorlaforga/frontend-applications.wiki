@@ -11,21 +11,21 @@ render () is waar de UI wordt bijgewerkt en weergegeven. render () functie is he
 
 _Voordelen React_
 
-*Virtual DOM maakt de UX een stuk makkelijker, hierdoor kunnen developers er sneller in werken.
-*In react kan je werken met components, wat dus ervoor zorgt dat veranderingen op de child, geen invloed hebben op de parent.
+* Virtual DOM maakt de UX een stuk makkelijker, hierdoor kunnen developers er sneller in werken.
+* In react kan je werken met components, wat dus ervoor zorgt dat veranderingen op de child, geen invloed hebben op de parent.
 
 _Nadelen React_
 
-*Veel boilerplate code nodig om een project op te zetten.
-*React leunt op JSX, hiervoor is wat meer kennis voor nodig dan Vue bijvoorbeeld.
+* Veel boilerplate code nodig om een project op te zetten.
+* React leunt op JSX, hiervoor is wat meer kennis voor nodig dan Vue bijvoorbeeld.
 
 _Voordelen Vue_
 
-*De boilerplate van vue is maar 18kb, erg klein dus.
+* De boilerplate van vue is maar 18kb, erg klein dus.
 
 _Nadelen Vue_
 
-*Is over het algemeen wat makkelijker te leren dan React.
+* Is over het algemeen wat makkelijker te leren dan React.
 
 ### React Components
 

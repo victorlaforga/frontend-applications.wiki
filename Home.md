@@ -3,3 +3,33 @@
 ## Frameworks
 In de eerste week moesten wij een framework kiezen. Ik heb zelf voor React gekozen omdat ik hier al eerder mee gewerkt bij mijn korte stage. Ik had ook kunnen kiezen om voor een ander framework te gaan en me kennis te verbreden, maar ik heb toch gekozen om me te verdiepen in React.
 
+### Real DOM vs virtual DOM
+De real DOM is de normale DOM die wordt ingeladen als je een webpagina laadt. React heeft een virtuele DOM, dit houdt in dat wanneer je een state aanmaakt in React dat die state kan veranderen. Elke keer wanneer iets de state update, dan update alleen de virtual DOM en niet de real DOM. 
+
+
+### Render
+render () is waar de UI wordt bijgewerkt en weergegeven. render () functie is het punt van binnenkomst waar de boom met React-elementen wordt gemaakt. Wanneer een status of object binnen de component wordt bijgewerkt, retourneert render () een andere structuur met React-elementen. Als de setState () binnen het component gebruikt wordt, detecteert React onmiddellijk de statusverandering en wordt de component opnieuw weergegeven.
+
+_Voordelen React_
+*Virtual DOM maakt de UX een stuk makkelijker, hierdoor kunnen developers er sneller in werken.
+*In react kan je werken met components, wat dus ervoor zorgt dat veranderingen op de child, geen invloed hebben op de parent.
+
+_Nadelen React_
+*Veel boilerplate code nodig om een project op te zetten.
+*React leunt op JSX, hiervoor is wat meer kennis voor nodig dan Vue bijvoorbeeld.
+
+_Voordelen Vue_
+*De boilerplate van vue is maar 18kb, erg klein dus.
+
+_Nadelen Vue_
+*Is over het algemeen wat makkelijker te leren dan React.
+
+### React Components
+
+React is een declaratieve, efficiënte en flexibele JavaScript-bibliotheek om gebruikersinterfaces te bouwen. Hiermee kan je complexe UI's samenstellen uit kleine en geïsoleerde stukjes code die "componenten" worden genoemd.
+
+Een component neemt parameters op, genaamd props (kort voor 'properties'), en als dit uitgevoerd wordt dan krijg je een hiërarchische lay-out die verdeeld wordt in content blokken. De uitvoering wordt gedaan door de render methode.
+
+## Concept
+Voor mijn concept heb ik inspiratie gehaald uit iemand anders idee. Er was iemand in de klas die iets met sieraden ging doen. Ik ben vervolgens gaan nadenken en uiteindelijk wil ik me gaan richten om **_kleding/modeontwerpers_**, ik wil dat de gebruikers mijn applicatie gaan gebruiken _**als inspiratiebron**_ voor hun ontwerpen. Hier wil ik gaan kijken naar **4 verschillende kledingsoorten/categorieën**. _(zie afbeelding hieronder)_
+

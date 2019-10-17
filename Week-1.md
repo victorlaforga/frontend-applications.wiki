@@ -32,4 +32,5 @@ Een component neemt parameters op, genaamd props (kort voor 'properties'), en al
 
 ## Concept
 Voor mijn concept heb ik inspiratie gehaald uit iemand anders idee. Er was iemand in de klas die iets met sieraden ging doen. Ik ben vervolgens gaan nadenken en uiteindelijk wil ik me gaan richten om **_kleding/modeontwerpers_**, ik wil dat de gebruikers mijn applicatie gaan gebruiken _**als inspiratiebron**_ voor hun ontwerpen. Hier wil ik gaan kijken naar **4 verschillende kledingsoorten/categorieën**. _(zie afbeelding hieronder)_
+![concept](https://user-images.githubusercontent.com/37700441/67013246-16198080-f0f3-11e9-9d19-3ab7ef7e11f4.png)
 

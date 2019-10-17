@@ -10,17 +10,21 @@ De real DOM is de normale DOM die wordt ingeladen als je een webpagina laadt. Re
 render () is waar de UI wordt bijgewerkt en weergegeven. render () functie is het punt van binnenkomst waar de boom met React-elementen wordt gemaakt. Wanneer een status of object binnen de component wordt bijgewerkt, retourneert render () een andere structuur met React-elementen. Als de setState () binnen het component gebruikt wordt, detecteert React onmiddellijk de statusverandering en wordt de component opnieuw weergegeven.
 
 _Voordelen React_
+
 *Virtual DOM maakt de UX een stuk makkelijker, hierdoor kunnen developers er sneller in werken.
 *In react kan je werken met components, wat dus ervoor zorgt dat veranderingen op de child, geen invloed hebben op de parent.
 
 _Nadelen React_
+
 *Veel boilerplate code nodig om een project op te zetten.
 *React leunt op JSX, hiervoor is wat meer kennis voor nodig dan Vue bijvoorbeeld.
 
 _Voordelen Vue_
+
 *De boilerplate van vue is maar 18kb, erg klein dus.
 
 _Nadelen Vue_
+
 *Is over het algemeen wat makkelijker te leren dan React.
 
 ### React Components

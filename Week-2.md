@@ -1,1 +1,2 @@
 # Week 2
+Na de herfstvakantie was het weer tijd om aan de slag te gaan. Op maandag ben ik aan de slag gegaan met state en props. Dit was nog iets wat nog niet heel duidelijk was voor mij. Ik kreeg de data in me console, maar niet in mijn applicatie. Dit is me vandaag wel gelukt en hiermee kan ik dus verder bouwen. Waar ik nu een beetje tegen aan loop is het filteren van de data in de queries, dit is een challenge voor morgen.

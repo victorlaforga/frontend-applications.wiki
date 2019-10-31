@@ -19,14 +19,6 @@ _Nadelen React_
 * Veel boilerplate code nodig om een project op te zetten.
 * React leunt op JSX, hiervoor is wat meer kennis voor nodig dan Vue bijvoorbeeld.
 
-_Voordelen Vue_
-
-* De boilerplate van vue is maar 18kb, erg klein dus.
-
-_Nadelen Vue_
-
-* Is over het algemeen wat makkelijker te leren dan React.
-
 ### React Components
 
 React is een declaratieve, efficiënte en flexibele JavaScript-bibliotheek om gebruikersinterfaces te bouwen. Hiermee kan je complexe UI's samenstellen uit kleine en geïsoleerde stukjes code die "componenten" worden genoemd.

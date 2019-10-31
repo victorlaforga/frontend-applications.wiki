@@ -10,3 +10,8 @@ Dit was en erg nuttige dag voor mezelf. Ik heb verschillende queries gemaakt per
 
 ## Donderdag
 ![](https://user-images.githubusercontent.com/37700441/67942928-3fe5a380-fbd9-11e9-9b74-131a31d84a5b.png)
+
+Op donderdag heb ik zo goed als mijn applicatie afgerond, ik heb het voor elkaar gekregen om voor elk kledingstuk een vernieuw knop te plaatsen die ervoor zorgt dat er een nieuw kledingstuk wordt gegenereerd (als de gebruiker niet blij is met de combinatie. Verder heb ik vandaag nog aan de CSS gewerkt om het mooi onder elkaar te krijgen. 
+
+### Discussie Frameworks
+Het was goed om de ervaringen en kennis van andere aan te horen. Wat vooral opviel is dat de minst bekende frameworks vaak wel als het onduidelijkst en 'slechts' werden ervaren. Dit kan natuurlijk door de documentatie komen of andere factoren. Een bijzonder punt van discussie die niet echt is gevoerd is was het laatste punt over de inkomsten van de eigenaren van de frameworks. Deze bestaan vaak uit donaties of bedrijven die geld er in pompen. Als ik mezelf zou moeten verplaatsen in de eigenaren van de frameworks had ik het anders aangepakt. Dit kan doormiddel van een soort van een maandelijks abonnement voor een lage prijs. Ik had er iig wel geld voor gevraagd, helemaal als ik er veel tijd in zou insteken.

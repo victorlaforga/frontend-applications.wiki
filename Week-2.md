@@ -7,3 +7,6 @@ Deze dag ben ik thuis gebleven omdat ik de nacht van maandag op dinsdag gewerkt 
 
 ## Woensdag
 Dit was en erg nuttige dag voor mezelf. Ik heb verschillende queries gemaakt per verschillend kledingonderdeel (schoeisel, kleding voor boven de romp, hoofdbedekking etc. Ik heb ook gezorgd dat er bij het refreshen van de pagina, en random object per kledingstuk wordt geladen. Dit wil ik nu omzetten in een button, dus als er op een knop wordt geklikt dat er dan een random outfit wordt samengesteld. Maar ook per kledingstuk een knop zodat je per kledingstuk kan kiezen om een nieuw object te genereren. Als de gebruiker bijvoorbeeld blij is met het schoeisel en de hoofdbedekking, maar niet met de broek? Dan kan de gebruiker kiezen om alleen de broek te veranderen bij het outfit, en hieruit vervolgens geïnspireerd raken voor een nieuw design. 
+
+## Donderdag
+![](https://user-images.githubusercontent.com/37700441/67942928-3fe5a380-fbd9-11e9-9b74-131a31d84a5b.png)

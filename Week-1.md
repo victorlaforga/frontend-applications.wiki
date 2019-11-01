@@ -1,6 +1,12 @@
 
 ## Frameworks
-In de eerste week moesten wij een framework kiezen. Ik heb zelf voor React gekozen omdat ik hier al eerder mee gewerkt bij mijn korte stage, hierbij heb ik me niet zo veel gefocust op het javascript, maar meer op de HTML & CSS. Ik had ook kunnen kiezen om voor een ander framework te gaan en me kennis te verbreden, maar ik heb toch gekozen om me te verdiepen in React.
+In de eerste week moesten wij een framework kiezen. We konden kiezen uit de volgende frameworks:
+* Vue
+* React
+* Ember
+* Svelte
+
+Ik heb zelf voor React gekozen omdat ik hier al eerder mee gewerkt bij mijn korte stage, hierbij heb ik me niet zo veel gewerkt met het javascript gedeelde omdat het een erg complexe applicatie was en precies midden in het project kwam. Ik had ook kunnen kiezen om voor een ander framework te gaan en me kennis te verbreden, maar ik heb toch gekozen om me te verdiepen in React.
 
 ### Van wie is React?
 React is een open source framework. Dit betekent dat iedereen er bij kan. Het framework is gemaakt door Facebook, en hun eerste release was op 26 maart 2015. In de periode van 4 jaar is het heel erg toegenomen, en zijn er ontzettend veel applicaties die op React draaien. Persoonlijk vind ik dat ik met school projecten niet al te kritisch naar de maker moet kijken omdat we nog lerende zijn. Wel is het handig om het mee te nemen in je keuze van je framework. Ook is het soort project belangrijk voor je framework keuze.

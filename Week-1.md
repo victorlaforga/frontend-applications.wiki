@@ -1,6 +1,6 @@
 
 ## Frameworks
-In de eerste week moesten wij een framework kiezen. Ik heb zelf voor React gekozen omdat ik hier al eerder mee gewerkt bij mijn korte stage. Ik had ook kunnen kiezen om voor een ander framework te gaan en me kennis te verbreden, maar ik heb toch gekozen om me te verdiepen in React.
+In de eerste week moesten wij een framework kiezen. Ik heb zelf voor React gekozen omdat ik hier al eerder mee gewerkt bij mijn korte stage, hierbij heb ik me niet zo veel gefocust op het javascript, maar meer op de HTML & CSS. Ik had ook kunnen kiezen om voor een ander framework te gaan en me kennis te verbreden, maar ik heb toch gekozen om me te verdiepen in React.
 
 ### Real DOM vs virtual DOM
 De real DOM is de normale DOM die wordt ingeladen als je een webpagina laadt. React heeft een virtuele DOM, dit houdt in dat wanneer je een state aanmaakt in React dat die state kan veranderen. Elke keer wanneer iets de state update, dan update alleen de virtual DOM en niet de real DOM. 
@@ -21,11 +21,11 @@ _Nadelen React_
 
 ### React Components
 
-React is een declaratieve, efficiënte en flexibele JavaScript-bibliotheek om gebruikersinterfaces te bouwen. Hiermee kan je complexe UI's samenstellen uit kleine en geïsoleerde stukjes code die "componenten" worden genoemd.
+React is een efficiënte en flexibele JavaScript-bibliotheek om gebruikersinterfaces te bouwen. Hiermee kan je moeilijke UI's samenstellen uit kleine en geïsoleerde stukjes code die "componenten" worden genoemd.
 
-Een component neemt parameters op, genaamd props (kort voor 'properties'), en als dit uitgevoerd wordt dan krijg je een hiërarchische lay-out die verdeeld wordt in content blokken. De uitvoering wordt gedaan door de render methode.
+Een component neemt parameters op, genaamd props (kort voor 'properties'), en als dit uitgevoerd wordt dan krijg je een lay-out die verdeeld wordt in content blokken. De uitvoering wordt gedaan door de render methode.
 
 ## Concept
-Voor mijn concept heb ik inspiratie gehaald uit iemand anders idee. Er was iemand in de klas die iets met sieraden ging doen. Ik ben vervolgens gaan nadenken en uiteindelijk wil ik me gaan richten om **_kleding/modeontwerpers_**, ik wil dat de gebruikers mijn applicatie gaan gebruiken _**als inspiratiebron**_ voor hun ontwerpen. Hier wil ik gaan kijken naar **4 verschillende kledingsoorten/categorieën**. _(zie afbeelding hieronder)_
+Voor mijn concept heb ik inspiratie gehaald uit iemand anders idee. Er was iemand in de klas die iets met sieraden ging doen. Ik ben vervolgens gaan nadenken en uiteindelijk wil ik mij gaan richten op **_kleding/modeontwerpers_**, ik wil dat de gebruikers mijn applicatie gaan gebruiken _**als inspiratiebron**_ voor hun nieuwe ontwerpen/kledingstukken. Hier wil ik gaan kijken naar **4 verschillende kledingsoorten/categorieën**. _(zie afbeelding hieronder)_
 ![concept](https://user-images.githubusercontent.com/37700441/67013246-16198080-f0f3-11e9-9d19-3ab7ef7e11f4.png)
 

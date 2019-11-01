@@ -2,6 +2,9 @@
 ## Frameworks
 In de eerste week moesten wij een framework kiezen. Ik heb zelf voor React gekozen omdat ik hier al eerder mee gewerkt bij mijn korte stage, hierbij heb ik me niet zo veel gefocust op het javascript, maar meer op de HTML & CSS. Ik had ook kunnen kiezen om voor een ander framework te gaan en me kennis te verbreden, maar ik heb toch gekozen om me te verdiepen in React.
 
+### Van wie is React?
+React is een open source framework. Dit betekent dat iedereen er bij kan. Het framework is gemaakt door Facebook, en hun eerste release was op 26 maart 2015. In de periode van 4 jaar is het heel erg toegenomen, en zijn er ontzettend veel applicaties die op React draaien. Persoonlijk vind ik dat ik met school projecten niet al te kritisch naar de maker moet kijken omdat we nog lerende zijn. Wel is het handig om het mee te nemen in je keuze van je framework. Ook is het soort project belangrijk voor je framework keuze.
+
 ### Real DOM vs virtual DOM
 De real DOM is de normale DOM die wordt ingeladen als je een webpagina laadt. React heeft een virtuele DOM, dit houdt in dat wanneer je een state aanmaakt in React dat die state kan veranderen. Elke keer wanneer iets de state update, dan update alleen de virtual DOM en niet de real DOM. 
 

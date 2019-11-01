@@ -24,8 +24,9 @@ _Nadelen React_
 React is een efficiënte en flexibele JavaScript-bibliotheek om gebruikersinterfaces te bouwen. Hiermee kan je moeilijke UI's samenstellen uit kleine en geïsoleerde stukjes code die "componenten" worden genoemd.
 
 Een component neemt parameters op, genaamd props (kort voor 'properties'), en als dit uitgevoerd wordt dan krijg je een lay-out die verdeeld wordt in content blokken. De uitvoering wordt gedaan door de render methode.
-
+## SPARQL 
+I pitched my concept to Cindy and had a SPARQL workshop by Ivo. The workshop was very useful to gain more knowledge about how to retrieve the data with SPARQL.
 ## Concept
-Voor mijn concept heb ik inspiratie gehaald uit iemand anders idee. Er was iemand in de klas die iets met sieraden ging doen. Ik ben vervolgens gaan nadenken en uiteindelijk wil ik mij gaan richten op **_kleding/modeontwerpers_**, ik wil dat de gebruikers mijn applicatie gaan gebruiken _**als inspiratiebron**_ voor hun nieuwe ontwerpen/kledingstukken. Hier wil ik gaan kijken naar **4 verschillende kledingsoorten/categorieën**. _(zie afbeelding hieronder)_
+Voor mijn concept heb ik inspiratie gehaald uit iemand anders idee. Er was iemand in de klas die iets met sieraden ging doen. Ik ben vervolgens gaan nadenken en uiteindelijk wil ik mij gaan richten op **_kleding/modeontwerpers_**, ik wil dat de gebruikers mijn applicatie gaan gebruiken _**als inspiratiebron**_ voor hun nieuwe ontwerpen/kledingstukken. Dit concept heb ik vervolgens aan Cindy gepitched. Ze was benieuwd naar de uitkomst. Hier wil ik gaan kijken naar **4 verschillende kledingsoorten/categorieën**. _(zie afbeelding hieronder)_
 ![concept](https://user-images.githubusercontent.com/37700441/67013246-16198080-f0f3-11e9-9d19-3ab7ef7e11f4.png)
 
